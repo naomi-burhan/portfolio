@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#26374A" name="theme-color"/>
+<title>Anastasya Naomi Burhan | Portfolio</title>
+<style>
+:root{--navy:#26374A;--teal:#567C8D;--blue:#B8CEDA;--mist:#E8EDF0;--white:#fff;--ink:#172d49;--muted:#607184;--line:#dce6ed;--pale:#f5f9fc}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif;background:#eef4f8;line-height:1.5}a{text-decoration:none;color:inherit}.shell{width:min(1440px,calc(100% - 28px));margin:14px auto;background:#fff;border:1px solid #d9e5ed;border-radius:26px;overflow:hidden;box-shadow:0 18px 50px rgba(38,55,74,.12)}.wrap{width:min(1180px,calc(100% - 76px));margin:auto}
+header{height:72px;border-bottom:1px solid #dce6ed;background:rgba(255,255,255,.92);display:flex;align-items:center}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;font-size:27px;white-space:nowrap;color:var(--navy)}.brand b{color:#397fa7}.brand .dot{color:#397fa7}.nav-right{display:flex;align-items:center;gap:42px}nav{display:flex;gap:38px}nav a{font-size:14px;font-weight:650;color:#162d49}nav a:hover{color:#397fa7}.menu{display:none;border:0;background:none;font-size:25px;color:var(--navy)}
+.hero{position:relative;min-height:374px;background:linear-gradient(105deg,#fff 0%,#f7fafc 48%,#e6f0f6 100%);overflow:hidden}.hero:before{content:"";position:absolute;right:-7%;top:-70%;width:58%;height:190%;background:linear-gradient(135deg,transparent 0 28%,rgba(184,206,218,.55) 28% 54%,rgba(86,124,141,.15) 54% 72%,transparent 72%);transform:rotate(-10deg)}.hero:after{content:"";position:absolute;right:0;bottom:0;width:38%;height:5px;background:var(--teal);opacity:.35}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;min-height:374px;gap:20px;padding:34px 0 28px}.hero-copy{padding:8px 0}.hero h1{font-size:clamp(38px,4vw,54px);line-height:1.08;letter-spacing:-1.7px;color:#102c50;margin:0 0 10px;font-weight:820}.hero h2{font-size:23px;line-height:1.25;color:#347da5;margin:0 0 18px;font-weight:750}.hero p{font-size:17px;line-height:1.55;max-width:590px;margin:0;color:#152d4b}.edu{display:flex;align-items:center;gap:13px;margin-top:20px;font-weight:750;font-size:15px}.ub-logo{width:43px;height:43px;display:grid;place-items:center;border-radius:50%;background:var(--navy);color:#f4c95d;border:3px solid #c6d8e2;font-family:Georgia,serif;font-weight:bold}.edu .place{border-left:2px solid #526d87;padding-left:14px;margin-left:3px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:21px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid #4c8cb1;border-radius:28px;padding:10px 19px;font-size:13px;font-weight:650;background:#fff;color:#153255}.btn.primary{background:#102e55;color:#fff;border-color:#102e55}.btn:hover{transform:translateY(-2px)}.portrait-area{height:350px;position:relative;display:flex;align-items:end;justify-content:center}.portrait-shape{position:absolute;width:360px;height:330px;right:5%;bottom:0;border-radius:48% 48% 0 0;background:linear-gradient(140deg,#d7e8f3,#a9cce0);opacity:.95}.portrait-placeholder{position:relative;z-index:1;width:300px;height:330px;border-radius:48% 48% 0 0;background:linear-gradient(145deg,#e6eef3,#c8dbe7);display:flex;align-items:center;justify-content:center;color:#567c8d;font:700 54px Georgia,serif;border:1px solid #c7d9e4}.portrait-placeholder small{position:absolute;bottom:18px;font:12px Inter,Arial,sans-serif;color:#536d80}
+section{padding:34px 0}.section-title{display:flex;align-items:center;gap:12px;margin:0 0 18px;font-size:27px;line-height:1.15;letter-spacing:-.5px;color:#102e55;font-weight:800}.section-title:before{content:"";width:4px;height:29px;background:#3986ad;border-radius:3px}.section-title:after{content:"";height:1px;background:#d5e1e9;flex:1}.view{font-size:13px;color:#2479a6;white-space:nowrap;font-weight:650}
+.middle{display:grid;grid-template-columns:1.08fr .92fr;gap:38px;padding-top:28px;padding-bottom:28px}.section-top{display:flex;align-items:center;gap:14px;margin-bottom:16px}.section-top .section-title{flex:1;margin:0}.timeline{border-left:1.5px solid #6ca1c1;margin-left:7px;padding-left:24px;display:grid;gap:15px}.role{position:relative}.role:before{content:"";position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;background:#347fa7;border:2px solid white;box-shadow:0 0 0 1px #347fa7}.role h3{font-size:14px;line-height:1.3;color:#122e50;margin:0 0 2px}.role .meta{font-size:12px;color:#4d7190}.role p{font-size:12px;color:#607184;margin:4px 0 0}.pub-list{display:grid;gap:12px}.pub{border:1px solid #dce7ee;border-radius:14px;padding:13px;background:#fff;box-shadow:0 4px 12px rgba(38,55,74,.05)}.pub h3{font-size:14px;line-height:1.35;margin:0 0 5px;color:#132f50}.pub p{font-size:11px;color:#687d8e;margin:0}.pub .read{display:inline-block;color:#277da8;font-size:11px;font-weight:700;margin-top:7px}
+.projects{background:#fbfdfe;padding-top:35px;padding-bottom:42px}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.project{border:1px solid #dce6ed;border-radius:17px;overflow:hidden;background:#fff;box-shadow:0 7px 18px rgba(38,55,74,.07);transition:.2s}.project:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(38,55,74,.1)}.project img{width:100%;height:205px;object-fit:cover;display:block;border-bottom:1px solid var(--line)}.project-body{padding:17px 19px 18px}.project h3{font-size:17px;line-height:1.3;margin:0 0 5px;color:#102e55}.project .sub{font-size:12px;color:#397fa7;margin:0 0 9px;font-weight:650}.project p{font-size:12px;color:#5d7081;margin:0 0 11px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{font-size:10px;background:#edf4f8;color:#345a74;padding:5px 8px;border-radius:20px}.project-placeholder{height:205px;background:linear-gradient(135deg,#dcebf3,#b7d2e2);display:grid;place-items:center;text-align:center;color:#173957;padding:20px}.project-placeholder strong{font-size:21px;line-height:1.2}.project-placeholder span{display:block;font-size:11px;margin-top:8px;color:#496d86}
+.tools{padding:35px 0;background:#f4f8fa}.tool-grid{display:grid;grid-template-columns:repeat(11,1fr);gap:10px}.tool{background:#fff;border:1px solid #dce6ed;border-radius:12px;padding:12px 5px;text-align:center;font-size:10px;font-weight:700;color:#243e58}.tool-icon{width:31px;height:31px;border-radius:9px;background:#eaf2f6;color:#347fa7;display:grid;place-items:center;margin:0 auto 7px;font-size:14px;font-weight:900}
+footer{background:#102d52;color:#fff;padding:22px 0}.foot{display:flex;align-items:center;justify-content:space-between;gap:20px}.foot-brand{font:26px Georgia,serif}.foot-links{display:flex;gap:20px;font-size:18px}.foot-links a{color:#e6f0f6}
+@media(max-width:900px){.wrap{width:calc(100% - 48px)}.middle{gap:24px}.tool-grid{grid-template-columns:repeat(6,1fr)}.hero h1{font-size:43px}.hero h2{font-size:20px}}
+@media(max-width:650px){.shell{width:calc(100% - 14px);margin:7px auto;border-radius:19px}.wrap{width:calc(100% - 34px)}header{height:62px}.brand{font-size:22px}.menu{display:block}.nav{position:relative}.nav-right{display:none;position:absolute;top:61px;left:-17px;right:-17px;background:#fff;padding:17px 22px;border-bottom:1px solid var(--line);z-index:10}.nav-right.open{display:block}.nav-right nav{display:flex;flex-direction:column;gap:14px}.hero-grid{grid-template-columns:1fr;gap:8px;padding:38px 0 0}.hero h1{font-size:39px}.hero h2{font-size:18px}.hero p{font-size:14px}.edu{font-size:12px;flex-wrap:wrap}.ub-logo{width:36px;height:36px}.hero-buttons{gap:8px}.btn{font-size:11px;padding:9px 12px}.portrait-area{height:260px;margin-top:8px}.portrait-shape{width:270px;height:245px;right:50%;transform:translateX(50%)}.portrait-placeholder{height:245px;width:225px;font-size:43px}.middle{grid-template-columns:1fr;gap:34px;padding-top:28px}.section-title{font-size:23px}.project-grid{grid-template-columns:1fr}.project img,.project-placeholder{height:190px}.tools{padding:30px 0}.tool-grid{grid-template-columns:repeat(3,1fr)}.foot{align-items:flex-start;flex-direction:column}.foot-brand{font-size:23px}}
+
+/* Experience skills integrated from anb_portofolio source */
+.skill-chip{background:#e4f3e7!important;color:#276749!important;border-radius:6px!important;font-size:11px!important;font-weight:650!important;padding:5px 9px!important}
+#experience .role{padding:2px 0 7px}
+#experience .role h3{margin-bottom:3px}
+#experience .role .meta{line-height:1.4}
+#experience .chips{margin-top:6px}
+
+.tool-grid{grid-template-columns:repeat(auto-fit,minmax(82px,1fr))}
+</style>
+<style>
+.ub-logo-img{width:43px;height:43px;object-fit:contain;border-radius:50%;background:#fff;border:2px solid #c6d8e2;padding:1px}
+.building-backdrop{background-image:linear-gradient(135deg,rgba(38,55,74,.12),rgba(86,124,141,.12)),url('assets/embedded-asset-01.png');background-size:cover;background-position:center;border-radius:18px;opacity:1}
+.portrait-area{overflow:hidden;border-radius:18px}
+.portrait-photo{position:relative;z-index:2;width:300px;height:330px;object-fit:contain;object-position:bottom;mix-blend-mode:multiply;filter:drop-shadow(0 10px 15px rgba(38,55,74,.12))}
+.hero-cta{min-width:150px;padding:13px 26px;font-size:15px;font-weight:750}
+#experience .timeline{border-left:2px solid #6ca1c1;margin-left:8px;padding-left:25px;gap:18px}
+#experience .role:before{left:-32px;top:7px;width:11px;height:11px}
+#experience .role h3{font-size:16px;line-height:1.4}
+#experience .role .meta{font-size:13px}
+#experience .skill-chip{font-size:12px!important}
+#publications .pub h3{font-size:16px}
+#publications .pub p{font-size:12px;line-height:1.5}
+#publications .pub .read{font-size:12px}
+.tool-logo{width:42px;height:42px;object-fit:contain;display:block;margin:0 auto 8px}
+.tool-label{font-size:10px;line-height:1.35}
+.tool-grid{grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:12px}
+.project-trigger{cursor:pointer}.project-trigger:focus-visible{outline:3px solid #3986ad;outline-offset:3px}
+.project-modal{display:none;position:fixed;inset:0;z-index:1000;background:rgba(16,35,57,.78);overflow-y:auto;padding:28px 14px}
+.project-modal.open{display:block}
+.project-modal-panel{position:relative;width:min(900px,100%);margin:0 auto;background:#fff;border-radius:18px;padding:30px 34px;box-shadow:0 18px 60px rgba(0,0,0,.25);color:#172d49}
+.project-modal-panel h2{margin:0 42px 8px 0;color:#102e55;font-size:25px}
+.project-modal-panel h3{margin:18px 0 8px}
+.project-modal-panel p,.project-modal-panel li{font-size:14px;line-height:1.65;color:#52677b}
+.modal-subtitle{color:#397fa7!important;font-weight:700;margin:0 0 16px}
+.modal-dashboard{width:100%;height:auto;object-fit:contain;margin:14px 0;border:1px solid #dce6ed;border-radius:10px}
+.modal-close{position:absolute;right:18px;top:16px;border:0;border-radius:8px;background:#e8edf0;color:#26374a;font-size:26px;width:38px;height:38px;cursor:pointer}
+.modal-downloads{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.modal-downloads a{display:inline-flex;background:#102e55;color:#fff;padding:10px 16px;border-radius:22px;font-size:13px;font-weight:700}
+.footer-contact-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:15px}
+.footer-contact{display:flex;align-items:center;gap:9px;color:#e6f0f6!important}
+.contact-icon{display:grid;place-items:center;width:27px;height:27px;border:1px solid rgba(255,255,255,.4);border-radius:50%;font-size:13px;font-weight:800}
+.footer-separator{color:#9fb6ca;font-size:22px}
+footer .foot{justify-content:flex-start;gap:32px;flex-wrap:wrap}
+@media(max-width:650px){.portrait-photo{width:225px;height:245px}.hero-cta{min-width:125px;padding:10px 16px;font-size:12px}.project-modal-panel{padding:22px 18px}.project-modal-panel h2{font-size:21px}.footer-contact-row{gap:10px}}
+</style><style>
+.hero-visual,.portrait-area{position:relative;isolation:isolate;overflow:visible!important;background:transparent!important}
+.portrait-shape,.building-backdrop{position:absolute!important;inset:0!important;z-index:0!important;border-radius:0!important;
+ background-image:linear-gradient(125deg,rgba(219,235,244,.08),rgba(219,235,244,.02)),url('assets/embedded-asset-01.png')!important;
+ background-size:cover!important;background-position:center!important;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)!important;opacity:1!important}
+.portrait-photo{position:relative!important;z-index:3!important;display:block!important;width:clamp(260px,30vw,390px)!important;height:auto!important;max-height:520px!important;
+ object-fit:contain!important;object-position:center bottom!important;mix-blend-mode:normal!important;filter:drop-shadow(0 10px 14px rgba(22,45,68,.18))!important;background:transparent!important}
+.portrait-area:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+ background:linear-gradient(130deg,transparent 0 20%,rgba(112,164,197,.24) 20% 26%,transparent 26% 54%,rgba(112,164,197,.17) 54% 61%,transparent 61%);clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+</style><style>
+/* ANB final requested hero layering + Garuda source download */
+#home .portrait-area{position:relative;isolation:isolate;overflow:hidden}
+#home .portrait-shape.building-backdrop{
+ position:absolute!important;z-index:1!important;right:0!important;bottom:0!important;
+ width:100%!important;height:100%!important;border-radius:0!important;opacity:1!important;
+ background-image:linear-gradient(135deg,rgba(38,55,74,.10),rgba(86,124,141,.08)),url(assets/embedded-asset-01.png)!important;
+ background-size:cover!important;background-position:center 48%!important;
+ clip-path:polygon(19% 0,100% 0,100% 100%,0 100%)!important;
+}
+#home .portrait-photo{
+ position:relative!important;z-index:3!important;width:clamp(245px,29vw,365px)!important;
+ height:auto!important;max-height:100%!important;object-fit:contain!important;
+ object-position:center bottom!important;background:transparent!important;
+ filter:drop-shadow(0 9px 12px rgba(22,45,68,.15))!important;
+}
+#home .portrait-area:before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+ background:linear-gradient(130deg,transparent 0 24%,rgba(112,164,197,.20) 24% 30%,transparent 30% 58%,rgba(112,164,197,.12) 58% 64%,transparent 64%)}
+#home .hero-buttons{display:none!important}
+#pbi-modal .modal-downloads a.source-download{background:#567c8d;color:#fff;border-color:#567c8d}
+#pbi-modal h3{margin:14px 0 8px;color:#102e55;font-size:17px}
+#pbi-modal ul{padding-left:22px;margin:0 0 14px;color:#5d7081}
+#pbi-modal li{margin:5px 0;font-size:13px;line-height:1.5}
+@media(max-width:650px){
+ #home .portrait-area{height:280px!important}
+ #home .portrait-shape.building-backdrop{clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)!important;background-position:center!important}
+ #home .portrait-photo{width:min(270px,76vw)!important;max-height:330px!important}
+}
+</style><style>
+/* User-requested correction: portrait only, no building background */
+#home .portrait-area{background:transparent!important;overflow:visible!important;isolation:isolate}
+#home .portrait-area .portrait-shape{display:none!important;background:none!important}
+#home .portrait-area:before{display:none!important;content:none!important;background:none!important}
+#home .portrait-photo{position:relative!important;z-index:3!important;display:block!important;
+ background:transparent!important;mix-blend-mode:normal!important;object-fit:contain!important;
+ object-position:center bottom!important;filter:drop-shadow(0 8px 10px rgba(22,45,68,.12))!important}
+</style>
+<style>
+/* Final requested change: replace only the hero portrait and its presentation. */
+#home.hero{min-height:420px}
+#home .hero-grid{min-height:420px;align-items:stretch;grid-template-columns:1.08fr .92fr;gap:20px;padding-top:0;padding-bottom:0}
+#home .hero-copy{align-self:center;position:relative;z-index:4;padding:34px 0}
+#home .portrait-area{position:relative;align-self:stretch;height:auto;min-height:420px;display:block;overflow:hidden;border-radius:0;isolation:isolate;
+ width:calc(100% + max(38px, (100vw - 1180px)/2 + 38px));margin-right:calc(-1 * max(38px, (100vw - 1180px)/2 + 38px));}
+#home .portrait-area .portrait-shape,#home .portrait-area .portrait-placeholder{display:none!important}
+#home .portrait-area .portrait-photo{position:absolute!important;inset:0!important;z-index:1!important;display:block!important;width:100%!important;height:100%!important;max-height:none!important;
+ object-fit:cover!important;object-position:center 24%!important;background:none!important;mix-blend-mode:normal!important;filter:none!important}
+#home .portrait-area:after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+ background:linear-gradient(90deg,rgba(247,250,252,.18) 0%,rgba(16,46,85,.02) 24%,transparent 55%);}
+@media(max-width:650px){
+ #home.hero{min-height:0}
+ #home .hero-grid{grid-template-columns:1fr;gap:8px;padding:34px 0 0;min-height:0}
+ #home .hero-copy{padding:8px 0 18px}
+ #home .portrait-area{height:300px;min-height:300px;width:calc(100% + 34px);margin:0 -17px;
+  border-radius:0;overflow:hidden}
+ #home .portrait-area .portrait-photo{object-position:center 23%!important}
+}
+</style>
+
+<style id="anb-final-header-fix">
+/* Restore the original hero actions and keep all other sections untouched. */
+#home .hero-buttons{display:flex!important;visibility:visible!important;opacity:1!important;position:relative;z-index:5;gap:12px;flex-wrap:wrap;margin-top:21px}
+#home .hero-buttons .btn{display:inline-flex!important;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
+#home .portrait-area{
+  transform:translateX(-62px);
+  width:calc(100% + 62px)!important;
+  min-width:calc(100% + 62px)!important;
+}
+#home .portrait-area .portrait-photo{
+  width:100%!important;height:100%!important;max-height:none!important;
+  object-fit:cover!important;object-position:center 24%!important;
+}
+@media(max-width:650px){
+  #home .hero-buttons{display:flex!important}
+  #home .portrait-area{transform:none;width:calc(100% + 34px)!important;min-width:0!important}
+}
+</style>
+
+<style id="anb-portrait-edge-final">
+/* Portrait-only adjustment: extend the existing photo to the hero boundaries.
+   All content, buttons, links, and other sections remain untouched. */
+@media (min-width: 651px) {
+  #home.hero { overflow:hidden!important; }
+  #home .hero-grid { position:relative!important; min-height:420px!important; }
+  #home .portrait-area {
+    position:absolute!important;
+    top:0!important;
+    bottom:0!important;
+    right:calc(-1 * max(38px, (100vw - 1180px)/2 + 38px))!important;
+    left:48%!important;
+    width:auto!important;
+    min-width:0!important;
+    height:auto!important;
+    min-height:0!important;
+    margin:0!important;
+    transform:none!important;
+    border-radius:0!important;
+    overflow:hidden!important;
+  }
+  #home .portrait-area .portrait-photo {
+    position:absolute!important;
+    inset:0!important;
+    width:100%!important;
+    height:100%!important;
+    max-height:none!important;
+    object-fit:cover!important;
+    object-position:center 22%!important;
+  }
+}
+@media (max-width:650px) {
+  #home .portrait-area { transform:none!important; }
+}
+</style>
+
+<style id="anb-portrait-top-bottom-flush">
+/* Final portrait-only fix: remove the remaining top and bottom gaps.
+   Keep the original hero copy, actions, navigation, and all other sections intact. */
+@media (min-width: 651px) {
+  #home .portrait-area {
+    top: -34px !important;
+    bottom: -38px !important;
+  }
+}
+</style>
+<style id="revision-responsive-certificates">
+/* Revision: responsive navigation, balanced content columns, certificates and contact details */
+#projects { order: -1; }
+.middle { align-items:stretch; }
+#experience { grid-row:span 2; }
+#certificates { grid-column:2; padding-top:0; min-height:0; }
+.certificate-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; align-items:stretch; }
+.certificate-card { min-width:0; overflow:hidden; border:1px solid #dce7ee; border-radius:12px; background:#fff; box-shadow:0 4px 12px rgba(38,55,74,.05); display:flex; flex-direction:column; }
+.certificate-image { display:block; width:100%; height:92px; object-fit:contain; background:#f7fafc; border-bottom:1px solid #dce7ee; }
+.certificate-body { padding:9px 10px 10px; }
+.certificate-body h3 { margin:0 0 5px; color:#132f50; font-size:11px; line-height:1.3; }
+.certificate-body p { margin:0; color:#607184; font-size:9px; line-height:1.4; }
+#experience, #publications, #certificates { min-width:0; }
+nav { gap:clamp(12px,2vw,28px); }
+nav a { white-space:nowrap; }
+.footer-contact-row { min-width:0; }
+@media (max-width:900px) {
+  .nav-right nav { gap:12px; }
+  nav a { font-size:12px; }
+  .middle { grid-template-columns:minmax(0,1fr) minmax(0,.92fr); }
+  .certificate-image { height:82px; }
+  .certificate-body h3 { font-size:10px; }
+  .certificate-body p { font-size:8.5px; }
+}
+@media (max-width:650px) {
+  .middle { grid-template-columns:1fr; }
+  #experience { grid-row:auto; }
+  #certificates { grid-column:auto; padding-top:0; }
+  .certificate-list { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .certificate-image { height:78px; }
+  .certificate-body { padding:8px; }
+  .certificate-body h3 { font-size:10px; }
+  .certificate-body p { font-size:8px; }
+  .nav-right { max-height:calc(100vh - 70px); overflow-y:auto; }
+  .nav-right nav { gap:12px; }
+  .nav-right nav a { font-size:14px; }
+  .footer-contact-row { align-items:flex-start; flex-direction:column; gap:10px; }
+  .footer-separator { display:none; }
+}
+</style>
+</head>
+<body>
+<div class="shell">
+<header><div class="wrap nav">
+<a class="brand" href="#home"><b>ANB</b> │ Portfolio<span class="dot">.</span></a>
+<button aria-label="Toggle menu" class="menu" onclick="document.querySelector('.nav-right').classList.toggle('open')">☰</button>
+<div class="nav-right"><nav><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#certificates">Certificates</a><a href="#tools">Tools I Use</a><a href="#contact">Contact</a></nav></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div class="hero-copy">
+<h1>Anastasya Naomi Burhan</h1>
+<h2>Economics, Finance and Banking Student</h2>
+<p>Specializing in Digital Finance and Banking,<br class="desktop"/> with project experience in Data Analytics and Data Visualization.</p>
+<div class="edu"><img alt="Universitas Brawijaya logo" class="ub-logo-img" src="assets/embedded-asset-02.png"/><span>University of Brawijaya</span><span class="place">Jakarta, Indonesia</span></div>
+<div class="hero-buttons">
+  <a class="btn primary" href="#projects">View Projects <span aria-hidden="true">→</span></a>
+<a class="btn" href="assets/Anastasya_Naomi_Burhan_CV.pdf" download="Anastasya_Naomi_Burhan_CV.pdf">Download CV <span aria-hidden="true">↓</span></a>
+</div>
+</div>
+<div class="portrait-area"><img alt="Anastasya Naomi Burhan portrait" class="portrait-photo" src="assets/embedded-asset-03.jpg"/></div>
+</div></section>
+<section class="projects" id="projects"><div class="wrap">
+<div class="section-top"><h2 class="section-title">Selected Projects</h2></div>
+<div class="project-grid">
+<article class="project project-trigger" data-modal="excel-modal" role="button" tabindex="0"><img alt="Bank Marketing Analytics Dashboard screenshot" src="assets/embedded-asset-04.jpg"/><div class="project-body"><h3>UCI Bank Marketing Analytics Dashboard</h3><p class="sub">An interactive dashboard analyzing deposit marketing campaign
+      conversion performance, customer characteristics, and contact strategies.</p><p>Interactive analysis of deposit campaign conversion, customer characteristics, and contact strategies using KPI monitoring, PivotTables, PivotCharts, and slicers.</p><div class="chips"><span class="chip">Conversion: 11.5%</span><span class="chip">Contact Frequency</span><span class="chip">Customer Data</span></div></div></article>
+<article class="project project-trigger" data-modal="pbi-modal" role="button" tabindex="0"><img alt="Garuda Indonesia’s Corporate Treasury Dashboard thumbnail" src="assets/embedded-asset-05.png"/><div class="project-body"><h3>Garuda Indonesia’s Corporate Treasury Dashboard</h3><p class="sub">Power BI · 2022–2025</p><p>An interactive Power BI dashboard analyzing Garuda Indonesia’s corporate treasury performance from 2022 to 2025, focusing on liquidity, cash flow, and financial stability.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">Corporate Treasury</span></div></div></article></div></div></section>
+
+<div class="wrap middle">
+<section id="experience"><h2 class="section-title">Experience</h2><div class="timeline"><div class="role"><h3>Study and Development Associate</h3><div class="meta">Bank Indonesia Corner UB</div><div class="meta">Feb 2026 – Dec 2026</div><div class="chips"><span class="chip skill-chip">Research Skills</span><span class="chip skill-chip">Teamwork</span></div></div><div class="role"><h3>Research and Development Compliance Auditor</h3><div class="meta">HMDIE FEB UB</div><div class="meta">Jan 2026 – Dec 2026</div><div class="chips"><span class="chip skill-chip">Organizational Development</span><span class="chip skill-chip">Attention to Detail</span><span class="chip skill-chip">Internal Controls</span></div></div><div class="role"><h3>Staff of Knowledge, Research and Development Department</h3><div class="meta">HMDIE FEB UB</div><div class="meta">Mar 2025 – Dec 2025</div><div class="chips"><span class="chip skill-chip">Research Design</span><span class="chip skill-chip">Research Skills</span><span class="chip skill-chip">Teamwork</span></div></div><div class="role"><h3>Vice Head of Event Competition</h3><div class="meta">Intellectual Dialogue of Economics XX</div><div class="meta">May 2025 – Oct 2025</div><div class="chips"><span class="chip skill-chip">Leadership</span><span class="chip skill-chip">Teamwork</span><span class="chip skill-chip">Project Management</span></div></div><div class="role"><h3>Treasurer</h3><div class="meta">Methodist Student Camp “New Story Begins”</div><div class="meta">Nov 2023 – Jan 2024</div><div class="chips"><span class="chip skill-chip">Financial Reporting</span><span class="chip skill-chip">Treasury Management</span></div></div><div class="role"><h3>Head of Ticketing</h3><div class="meta">Methodist Cup “Euphoria”</div><div class="meta">May 2023 – Nov 2023</div><div class="chips"><span class="chip skill-chip">Leadership</span><span class="chip skill-chip">Teamwork</span><span class="chip skill-chip">Project Management</span><span class="chip skill-chip">Research and Development</span></div></div></div></section>
+<section id="publications"><div class="section-top"><h2 class="section-title">Publications</h2></div>
+<div class="pub-list"><a class="pub" href="https://hmdiefebrawijaya.medium.com/purbaya-effect-peningkatan-kepercayaan-investor-asing-dengan-ihsg-f3297e64f6f2" rel="noopener noreferrer" target="_blank"><h3>Purbaya Effect: Peningkatan Kepercayaan Investor Asing dengan IHSG</h3><p class="pub-date">HMDIE FEB UB · October 18, 2025 · Co-authored opinion article</p><p>The change of Indonesia’s Minister of Finance for the 2024–2028
+        period has influenced the Composite Stock Price Index. This article
+        explores its impact on foreign investor confidence.</p><span class="read">Read on Medium →</span></a><a class="pub" href="https://hmdiefebrawijaya.medium.com/ketegangan-geopolitik-bagaimana-keuangan-indonesia-dunia-311016df635a" rel="noopener noreferrer" target="_blank"><h3>Ketegangan Geopolitik, bagaimana Keuangan Indonesia &amp; Dunia?</h3><p class="pub-date">HMDIE FEB UB · October 4, 2025 · Co-authored opinion article</p><p>Global geopolitical conflicts increase economic uncertainty.
+        The article examines Indonesia’s financial resilience and
+        exposure to external risks.</p><span class="read">Read on Medium →</span></a><a class="pub" href="https://hmdiefebrawijaya.medium.com/ketergantungan-kilang-asing-terhadap-kemandirian-energi-indonesia-473c64aad2e7" rel="noopener noreferrer" target="_blank"><h3>Ketergantungan Kilang Asing Terhadap Kemandirian Energi Indonesia</h3><p class="pub-date">HMDIE FEB UB · June 15, 2025 · Co-authored opinion article</p><p>Indonesia’s dependence on foreign refineries despite abundant
+        natural resources raises concerns about costs and energy independence.</p><span class="read">Read on Medium →</span></a></div></section>
+
+<section id="certificates" class="certificates">
+  <div class="section-top"><h2 class="section-title">Certificates &amp; Achievements</h2></div>
+  <div class="certificate-list">
+    <article class="certificate-card">
+      <img class="certificate-image" src="assets/viswrite-creatify-2025-award.jpg" alt="1st Place VisWrite CREATIFY BRAWIJAYA 2025 certificate">
+      <div class="certificate-body">
+        <h3>1st Place in VisWrite CREATIFY BRAWIJAYA 2025</h3>
+        <p>Awarded 1st place out of 15 national contestants. Authored a winning essay titled <em>“Kurikulum Hijau: Transformasi Sistem Perguruan Tinggi Menuju Ekonomi Berkelanjutan”</em>, exploring macro-driven education models as catalysts for long-term economic sustainability.</p>
+      </div>
+    </article>
+    <article class="certificate-card">
+      <img class="certificate-image" src="assets/deloitte-financial-reporting-certificate.png" alt="Deloitte Conceptual Framework for Financial Reporting certificate of completion">
+      <div class="certificate-body">
+        <h3>Conceptual Framework for Financial Reporting – Deloitte (2026)</h3>
+        <p>Completed the e-learning program focusing on real-world case studies and advanced financial reporting frameworks to strengthen analytical proficiency.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+</div>
+<section class="tools" id="tools"><div class="wrap"><h2 class="section-title">Tools I Use</h2><div class="tool-grid"><div class="tool"><img alt="MS Word logo" class="tool-logo" src="assets/embedded-asset-06.png"/><div class="tool-label">MS Word</div></div><div class="tool"><img alt="MS Excel logo" class="tool-logo" src="assets/embedded-asset-07.png"/><div class="tool-label">MS Excel</div></div><div class="tool"><img alt="MS PowerPoint logo" class="tool-logo" src="assets/embedded-asset-08.png"/><div class="tool-label">MS PowerPoint</div></div><div class="tool"><img alt="Google Docs logo" class="tool-logo" src="assets/embedded-asset-09.png"/><div class="tool-label">Google Docs</div></div><div class="tool"><img alt="Google Sheets logo" class="tool-logo" src="assets/embedded-asset-10.png"/><div class="tool-label">Google Sheets</div></div><div class="tool"><img alt="Google Slides logo" class="tool-logo" src="assets/embedded-asset-11.png"/><div class="tool-label">Google Slides</div></div><div class="tool"><img alt="IBM SPSS Statistics logo" class="tool-logo" src="assets/embedded-asset-12.png"/><div class="tool-label">IBM SPSS Statistics</div></div><div class="tool"><img alt="Tableau logo" class="tool-logo" src="assets/embedded-asset-13.jpg"/><div class="tool-label">Tableau</div></div><div class="tool"><img alt="Canva logo" class="tool-logo" src="assets/embedded-asset-14.png"/><div class="tool-label">Canva</div></div><div class="tool"><img alt="CapCut logo" class="tool-logo" src="assets/embedded-asset-15.png"/><div class="tool-label">CapCut</div></div><div class="tool"><img alt="Power BI logo" class="tool-logo" src="assets/embedded-asset-16.png"/><div class="tool-label">Power BI</div></div></div></div></section>
+</main>
+<footer id="contact"><div class="wrap foot"><div class="foot-brand">Let’s Connect</div><div class="footer-contact-row"><a class="footer-contact" href="mailto:naomiburhan@gmail.com"><span class="contact-icon">✉</span><span>naomiburhan@gmail.com</span></a><span class="footer-separator">·</span><a class="footer-contact" href="tel:+628975818881"><span class="contact-icon" aria-hidden="true">☎</span><span>+62 897-5813-881</span></a><span class="footer-separator">·</span><a class="footer-contact" href="https://www.linkedin.com/" rel="noopener noreferrer" target="_blank"><span class="contact-icon linkedin-icon">in</span><span>Anastasya Naomi Burhan</span></a></div></div></footer>
+</div>
+<div aria-hidden="true" class="project-modal" id="excel-modal"><div aria-modal="true" class="project-modal-panel" role="dialog">
+<button class="modal-close" type="button">×</button><h2>UCI Bank Marketing Analytics Dashboard</h2><p class="modal-subtitle">Microsoft Excel · Banking Analytics · Campaign Performance</p><img alt="Excel dashboard preview" class="modal-dashboard" src="assets/embedded-asset-04.jpg"/>
+<p>Developed an interactive banking analytics dashboard to analyze customer responses to deposit marketing campaigns. The project evaluates campaign conversion performance, customer characteristics, and contact strategies through KPI monitoring, PivotTables, PivotCharts, and interactive slicers.</p>
+<h3>Key Insights</h3><ul><li>Conversion rate: 11.5% against a 15% target — below target.</li><li>Customers contacted more than five times: 10.5% against a 5% target — above target.</li><li>Unknown contact data: 29.3% against a 15% target — above target.</li></ul><p>Business implication: strengthen customer segmentation, optimize contact frequency, and improve customer data management.</p>
+<div class="modal-downloads"><a download="Dashboard - UCI Bank Marketing.xlsx" href="assets/embedded-asset-17.xlsx">Download Excel Dashboard</a><a download="KPI - UCI Bank Marketing.xlsx" href="assets/embedded-asset-18.xlsx">Download KPI Workbook</a></div></div></div><div aria-hidden="true" class="project-modal" id="kpi-modal"><div aria-modal="true" class="project-modal-panel" role="dialog"><button class="modal-close" type="button">×</button><h2>KPI UCI Bank Marketing</h2><p class="modal-subtitle">Microsoft Excel · KPI Monitoring</p><p>Companion KPI workbook for the UCI Bank Marketing project, comparing conversion rate, contact frequency, and unknown contact data with the selected targets.</p><div class="modal-downloads"><a download="KPI - UCI Bank Marketing.xlsx" href="assets/embedded-asset-18.xlsx">Download KPI Workbook</a></div></div></div><div aria-hidden="true" class="project-modal" id="pbi-modal"><div aria-modal="true" class="project-modal-panel" role="dialog"><button class="modal-close" type="button">×</button><h2>Garuda Indonesia’s Corporate Treasury Dashboard</h2><p class="modal-subtitle">Power BI · Corporate Treasury · 2022–2025</p><img alt="Garuda Indonesia treasury dashboard preview" class="modal-dashboard" src="assets/embedded-asset-05.png"/><p>An interactive Power BI dashboard analyzing Garuda Indonesia’s corporate treasury performance from 2022 to 2025, focusing on liquidity, cash flow, and financial stability.</p><h3>Dashboard Features</h3><ul><li><strong>Cash Position: </strong>Monitors cash availability.</li><li><strong>Operating Cash Flow: </strong>Analyzes cash generated from operations.</li><li><strong>Current Ratio: </strong>Evaluates short-term liquidity.</li><li><strong>Total Liabilities: </strong>Tracks financial obligations.</li><li><strong>Key Insights: </strong>Highlights significant financial trends and findings.</li></ul><div class="modal-downloads"><a download="Garuda Indonesia Corporate Treasury Dashboard 2022-2025.pbix" href="assets/embedded-asset-19.bin">Download Power BI Project (.pbix)</a><a class="source-download" download="Garuda Indonesia Financial Statement.xlsx" href="assets/embedded-asset-20.xlsx">Download Excel Source Data</a></div></div></div><script>document.querySelectorAll('.project-trigger').forEach(function(c){function show(){var m=document.getElementById(c.getAttribute('data-modal'));if(m){m.classList.add('open');m.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}}c.addEventListener('click',show);c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show();}});});document.querySelectorAll('.project-modal').forEach(function(m){m.addEventListener('click',function(e){if(e.target===m||e.target.classList.contains('modal-close')){m.classList.remove('open');m.setAttribute('aria-hidden','true');document.body.style.overflow='';}});});document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.project-modal.open').forEach(function(m){m.classList.remove('open');m.setAttribute('aria-hidden','true');});document.body.style.overflow='';}});</script></body></html>
